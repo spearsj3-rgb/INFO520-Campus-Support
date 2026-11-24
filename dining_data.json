@@ -1,0 +1,41 @@
+{
+    "dining_locations": [
+        {
+            "name": "Campus Dining Hall",
+            "location": "Main Campus",
+            "weekday_hours": "7 AM - 9 PM",
+            "weekend_hours": "9 AM - 7 PM",
+            "menu": [
+                "Scrambled eggs",
+                "Pancakes",
+                "Grilled chicken",
+                "Pasta",
+                "Salad"
+            ]
+        },
+        {
+            "name": "Snead Hall Cafe",
+            "location": "Business School",
+            "weekday_hours": "8 AM - 5 PM",
+            "weekend_hours": "Closed",
+            "menu": [
+                "Coffee",
+                "Bagels",
+                "Sandwiches",
+                "Muffins"
+            ]
+        },
+        {
+            "name": "Student Center Grill",
+            "location": "Student Center",
+            "weekday_hours": "11 AM - 8 PM",
+            "weekend_hours": "11 AM - 6 PM",
+            "menu": [
+                "Burgers",
+                "French fries",
+                "Chicken tenders",
+                "Veggie wraps"
+            ]
+        }
+    ]
+}
