@@ -1,0 +1,52 @@
+{
+  "university": "Virginia Commonwealth University (VCU) \u2014 simulated campus services",
+  "notice": "FICTIONAL VCU-THEMED CLASS DEMO \u2014 not official Virginia Commonwealth University information. All locations, prices, hours and policies below are invented.",
+  "currency": "USD",
+  "lots": [
+    {
+      "name": "VCU Demo Main Street Garage",
+      "campus_area": "Monroe Park (simulated)",
+      "type": "garage",
+      "weekday_hours": "6 AM - 11 PM",
+      "weekend_hours": "8 AM - 10 PM",
+      "hourly_rate_usd": 3,
+      "daily_max_usd": 15,
+      "permit": "Demo student parking pass or hourly visitor payment",
+      "capacity_spaces": 350,
+      "spaces_available": null,
+      "notes": "Demo garage near classroom buildings; availability is not tracked."
+    },
+    {
+      "name": "VCU Demo Health Campus Deck",
+      "campus_area": "MCV Campus (simulated)",
+      "type": "garage",
+      "weekday_hours": "24 hours",
+      "weekend_hours": "24 hours",
+      "hourly_rate_usd": 4,
+      "daily_max_usd": 20,
+      "permit": "Demo employee pass or visitor payment",
+      "capacity_spaces": 420,
+      "spaces_available": null,
+      "notes": "Fictional healthcare-campus parking option."
+    },
+    {
+      "name": "VCU Demo West Visitor Lot",
+      "campus_area": "Monroe Park (simulated)",
+      "type": "surface lot",
+      "weekday_hours": "7 AM - 9 PM",
+      "weekend_hours": "9 AM - 6 PM",
+      "hourly_rate_usd": 2,
+      "daily_max_usd": 10,
+      "permit": "Demo visitor payment; no overnight parking",
+      "capacity_spaces": 110,
+      "spaces_available": null,
+      "notes": "Fictional short-term visitor lot."
+    }
+  ],
+  "policies": {
+    "lost_ticket_fee_usd": 25,
+    "student_demo_monthly_permit_usd": 75,
+    "visitor_payments": "Pay at fictional onsite kiosk. No payment system is connected.",
+    "live_availability": false
+  }
+}
