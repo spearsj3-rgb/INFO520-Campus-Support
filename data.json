@@ -1,0 +1,7 @@
+{
+  "notice": "DEMO DATA ONLY — replace with verified facilities information",
+  "buildings": [
+    {"name": "Example Library", "hours": "8 AM–10 PM weekdays (example)", "services": ["Study areas", "Information desk"]},
+    {"name": "Example Recreation Center", "hours": "7 AM–9 PM weekdays (example)", "services": ["Fitness center", "Locker rooms"]}
+  ]
+}
