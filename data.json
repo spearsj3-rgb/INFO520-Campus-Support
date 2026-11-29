@@ -1,0 +1,61 @@
+{
+  "university": "Virginia Commonwealth University (VCU) \u2014 simulated campus services",
+  "notice": "FICTIONAL VCU-THEMED CLASS DEMO \u2014 not official Virginia Commonwealth University information. All locations, prices, hours and policies below are invented.",
+  "buildings": [
+    {
+      "name": "VCU Demo Academic Center",
+      "campus_area": "Monroe Park (simulated)",
+      "weekday_hours": "7 AM - 10 PM",
+      "weekend_hours": "9 AM - 6 PM",
+      "services": [
+        "study rooms",
+        "classrooms",
+        "computer labs"
+      ],
+      "service_desk": "Demo front desk (not a real contact)",
+      "maintenance_zone": "Zone A"
+    },
+    {
+      "name": "VCU Demo Student Wellness Center",
+      "campus_area": "Monroe Park (simulated)",
+      "weekday_hours": "6 AM - 9 PM",
+      "weekend_hours": "8 AM - 7 PM",
+      "services": [
+        "fitness equipment",
+        "recreation spaces",
+        "locker rooms"
+      ],
+      "service_desk": "Demo facility desk (not a real contact)",
+      "maintenance_zone": "Zone B"
+    },
+    {
+      "name": "VCU Demo Science Hall",
+      "campus_area": "MCV Campus (simulated)",
+      "weekday_hours": "8 AM - 8 PM",
+      "weekend_hours": "Closed",
+      "services": [
+        "instructional labs",
+        "meeting rooms",
+        "study lounge"
+      ],
+      "service_desk": "Demo building reception (not a real contact)",
+      "maintenance_zone": "Zone C"
+    }
+  ],
+  "maintenance": {
+    "demo_request_categories": [
+      "HVAC",
+      "plumbing",
+      "electrical",
+      "cleaning",
+      "accessibility",
+      "other"
+    ],
+    "priority_examples": {
+      "urgent": "Fictional active water leak or power outage; follow actual campus emergency protocols",
+      "routine": "Fictional broken light or room temperature concern"
+    },
+    "request_procedure": "Demo only: collect building, room, issue category and a description. This agent cannot submit a real work order.",
+    "ticket_submission_enabled": false
+  }
+}
