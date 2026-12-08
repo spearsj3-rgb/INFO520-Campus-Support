@@ -23,7 +23,7 @@ The system consists of six Cloud Run services:
 | campus-dining-mcp | Provides dining data |
 | campus-services-mcp | Provides parking and facilities data |
 
-![System Architecture](INF0520_architecture_diagram.png)
+![System Architecture](Info520_architecture_diagram.png)
 
 ## Technologies
 
