@@ -189,3 +189,14 @@ Access requires appropriate Google Cloud IAM permissions.
 
 This application was developed for the INFO 520 capstone
 project and is intended for educational demonstration only.
+## Generative AI Usage
+
+Generative AI, including ChatGPT, was used as a development and learning resource throughout this project. AI assistance supported the following activities:
+
+- Understanding multi-agent architecture and the implementation of A2A and MCP protocols.
+- Providing step-by-step guidance for configuring and deploying services on Google Cloud Platform.
+- Generating and refining portions of Python code, configuration files and Cloud Shell commands.
+- Troubleshooting authentication, IAM permissions, service connectivity and deployment errors.
+- Developing testing procedures and interpreting performance measurements and Cloud Logging results.
+
+AI-generated suggestions and code were reviewed, adapted, implemented and tested by team members. The team was responsible for architectural decisions, deployment, system integration, validation and final deliverables.
