@@ -46,7 +46,11 @@ The system consists of six Cloud Run services:
 4. Specialists retrieve information through MCP tools.
 5. The Coordinator combines the specialist responses.
 6. The final response is returned to the user.
+### Message Flow Diagram
 
+The following sequence diagram illustrates how a dining request travels through the Coordinator Agent, Dining Agent, and Dining MCP server.
+
+![Message Flow Diagram](INFO520_message_flow_diagram.png)
 The system also supports streaming responses through SSE.
 
 ## Dining MCP Tools
